@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tags Demo Project</title>
+    <meta name="description" content="A single-page demo covering all major HTML tags for revision">
+
+    <!-- Open Graph tags -->
+    <meta property="og:title" content="HTML Tags Demo">
+    <meta property="og:description" content="Every HTML tag in one project">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <h1>HTML Tags Demo Project</h1>
+        <nav aria-label="Main navigation">
+            <a href="#text">Text</a>
+            <a href="#lists">Lists</a>
+            <a href="#media">Media</a>
+            <a href="#table">Table</a>
+            <a href="#form">Form</a>
+            <a href="#interactive">Interactive</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ================= TEXT TAGS ================= -->
+        <section id="text">
+            <h2>1. Text Tags</h2>
+            <p>This is a normal paragraph with <strong>strong (important)</strong>,
+               <em>emphasis</em>, <b>bold</b>, <i>italic</i>,
+               <mark>highlighted</mark>, and <small>small</small> text.</p>
+
+            <p>Water is H<sub>2</sub>O and area is expressed as m<sup>2</sup>.</p>
+
+            <p><del>Old price $50</del> <ins>New price $40</ins></p>
+
+            <p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy.
+               Use the <code>console.log()</code> function.
+               Example output: <samp>Hello World</samp></p>
+
+            <p><abbr title="HyperText Markup Language">HTML</abbr> is the standard markup language.</p>
+
+            <blockquote cite="https://example.com">
+                This is a long quotation shown as a block.
+            </blockquote>
+
+            <p>She said <q>this is a short inline quote</q>.</p>
+
+            <pre>Preformatted text
+    keeps    spacing
+and line breaks</pre>
+
+            <hr>
+            <p>Line one<br>Line two (line break above)</p>
+        </section>
+
+        <!-- ================= LISTS ================= -->
+        <section id="lists">
+            <h2>2. Lists</h2>
+            <h3>Unordered</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <h3>Ordered</h3>
+            <ol>
+                <li>Learn tags</li>
+                <li>Build a page</li>
+                <li>Style with CSS</li>
+            </ol>
+
+            <h3>Description List</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Structure of a webpage</dd>
+                <dt>CSS</dt>
+                <dd>Styling of a webpage</dd>
+            </dl>
+        </section>
+
+        <!-- ================= LINKS & MEDIA ================= -->
+        <section id="media">
+            <h2>3. Links & Media</h2>
+
+            <p>
+                <a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer">External link (MDN)</a><br>
+                <a href="mailto:test@example.com">Email link</a><br>
+                <a href="tel:+911234567890">Phone link</a>
+            </p>
+
+            <figure>
+                <img src="https://placehold.co/300x150" alt="Placeholder demo image" width="300" height="150" loading="lazy">
+                <figcaption>Figure caption goes here</figcaption>
+            </figure>
+
+            <p>SVG shape:</p>
+            <svg width="100" height="100">
+                <circle cx="50" cy="50" r="40" fill="steelblue" />
+            </svg>
+        </section>
+
+        <!-- ================= TABLE ================= -->
+        <section id="table">
+            <h2>4. Table</h2>
+            <table>
+                <caption>Student Marks</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Name</th>
+                        <th scope="col">Subject</th>
+                        <th scope="col">Marks</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Arjun</td>
+                        <td>Math</td>
+                        <td>95</td>
+                    </tr>
+                    <tr>
+                        <td>Priya</td>
+                        <td>Science</td>
+                        <td>88</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Average</td>
+                        <td>91.5</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- ================= FORM ================= -->
+        <section id="form">
+            <h2>5. Form</h2>
+            <form action="#" method="POST">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" placeholder="Enter name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="pwd">Password:</label><br>
+                <input type="password" id="pwd" name="pwd" minlength="6"><br><br>
+
+                <label for="age">Age:</label><br>
+                <input type="number" id="age" name="age" min="1" max="100"><br><br>
+
+                <label for="dob">Date of birth:</label><br>
+                <input type="date" id="dob" name="dob"><br><br>
+
+                <label for="vol">Volume:</label><br>
+                <input type="range" id="vol" name="vol" min="0" max="100"><br><br>
+
+                <label for="color">Favorite color:</label><br>
+                <input type="color" id="color" name="color"><br><br>
+
+                <label for="file">Upload file:</label><br>
+                <input type="file" id="file" name="file"><br><br>
+
+                <input type="checkbox" id="subscribe" name="subscribe">
+                <label for="subscribe">Subscribe to newsletter</label><br><br>
+
+                <input type="radio" id="basic" name="plan" value="basic">
+                <label for="basic">Basic Plan</label>
+                <input type="radio" id="pro" name="plan" value="pro">
+                <label for="pro">Pro Plan</label><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="3" cols="30"></textarea><br><br>
+
+                <label for="country">Country:</label><br>
+                <select id="country" name="country">
+                    <optgroup label="Asia">
+                        <option value="in">India</option>
+                        <option value="jp">Japan</option>
+                    </optgroup>
+                </select><br><br>
+
+                <label for="browser">Favorite browser:</label>
+                <input list="browsers" id="browser" name="browser">
+                <datalist id="browsers">
+                    <option value="Chrome">
+                    <option value="Firefox">
+                </datalist><br><br>
+
+                <fieldset>
+                    <legend>Terms</legend>
+                    <input type="checkbox" id="agree" name="agree">
+                    <label for="agree">I agree to terms</label>
+                </fieldset><br>
+
+                <progress value="70" max="100"></progress> Upload progress<br><br>
+                <meter value="0.6" min="0" max="1">60%</meter> Storage used<br><br>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+
+        <!-- ================= INTERACTIVE / ADVANCED ================= -->
+        <section id="interactive">
+            <h2>6. Interactive & Advanced Tags</h2>
+
+            <details>
+                <summary>Click to expand</summary>
+                <p>Hidden content revealed using the details/summary tags.</p>
+            </details>
+
+            <br>
+
+            <button onclick="document.getElementById('myDialog').showModal()">Open Dialog</button>
+            <dialog id="myDialog">
+                <p>This is a dialog box.</p>
+                <button onclick="document.getElementById('myDialog').close()">Close</button>
+            </dialog>
+
+            <br><br>
+
+            <canvas id="myCanvas" width="200" height="100" style="border:1px solid #000;"></canvas>
+            <script>
+                const ctx = document.getElementById('myCanvas').getContext('2d');
+                ctx.fillStyle = 'tomato';
+                ctx.fillRect(10, 10, 150, 80);
+            </script>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <hr>
+        <p><small>&copy; 2026 HTML Demo Project. Built for revision purposes.</small></p>
+    </footer>
+
+</body>
+</html>
